@@ -1,0 +1,13 @@
+
+
+
+@for (item of checklistItems() | keyvalue; track item.key) {
+  <form class="checklist-item">
+    <label for="{{item.key}}">{{item.key}}</label>
+    @if (item.value==true) {
+      <span [class.Done]="item.value">{{item.value}}</span>
+    } @else {
+        <button (click)="onClick(item.key)"> I have done this</button>
+    }
+  </form>
+}

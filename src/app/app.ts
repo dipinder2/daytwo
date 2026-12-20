@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Checklist } from './components/checklist/checklist';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [ Checklist],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
